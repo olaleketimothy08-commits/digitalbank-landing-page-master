@@ -1,0 +1,343 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar ul li {
+  list-style: none;
+  display: inline;
+
+}
+
+ul li a {
+  text-decoration: none;
+  color: grey;
+  margin-left: 25px;
+  font-size: 16px;
+}
+
+ul li a:hover {
+  text-decoration: 2px underline green;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 10px;
+  background-color: rgb(236, 236, 236);
+  padding: 10px;
+  top: 0;
+  position: fixed;
+  width: 100%;
+
+}
+
+.w1 {
+  display: none;
+}
+
+.btn {
+  text-decoration: none;
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: rgb(9, 167, 9);
+}
+
+
+
+/* hero sectiion */
+.hero-section {
+  display: flex;
+  justify-content: space-around;
+  margin-left: 120px;
+  margin-top: 100px;
+}
+
+.img {
+  width: 500px;
+  height: 500px;
+}
+
+.hero-section div h1 {
+  width: 30%;
+  margin-bottom: 20px
+}
+
+.hero-section div p {
+  width: 40%;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  color: grey;
+}
+
+article {
+  background-color:whitesmoke;
+}
+article div {
+padding-left: 120px;
+  padding-top: 40px;
+
+}
+
+article div .p1 {
+  width: 40%;
+  margin-top: 20px;
+}
+
+article div h1 {
+  margin-top: 20px;
+}
+
+.main1 {
+  display: flex;
+  padding-top: 20px;
+  
+}
+
+.main1 div img {
+width: 50px;
+height: 50px;
+}
+
+.main1 div p {
+  width: 90%;
+  padding-bottom: 40px;
+}
+
+header h2 {
+  margin-top: 30px;
+  margin-left: 100px;
+  margin-bottom: 30px;
+}
+
+main {
+  display: flex;
+  margin-left: 100px;
+  gap: 10px;
+}
+
+.img1 {
+  width: 200px;
+  height: 160px;
+  border-radius: 8px;
+  margin-left: 1%;
+}
+
+.p2 {
+  width: 70%;
+  padding: 5px;
+}
+
+.h4 {
+  width: 70%;
+  padding: 5px;
+  background-color: white;
+  /* box-shadow: 1px 20px 20px black */
+}
+
+.h4:hover {
+  color: rgb(59, 243, 157);
+}
+
+header div {
+background-color: white;
+box-shadow: 1px 20px 12px 1px rgb(0, 0,0, 0.2);
+padding: 10px;
+}
+
+aside {
+  margin-top: 80px;
+  display: flex;
+  background-color: rgb(9, 19, 61);
+  padding: 40px;
+}
+aside {
+  justify-content: space-around;
+}
+aside div ul li {
+  list-style: none;
+  padding-bottom: 20px;
+}
+
+aside div a {
+  text-decoration: none;
+  color: white;
+  }
+
+  aside div a:hover {
+    color: rgb(51, 225, 238);
+    text-decoration: underline none;
+  }
+
+  .digital {
+    margin-top: 30px;
+    color: grey;
+  }
+/* Hero section ends here */
+
+@media only screen and (max-width:850px){
+
+  * {
+    flex-direction: row;
+  }
+  .navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 10px;
+  background-color: rgb(236, 236, 236);
+  padding: 10px;
+  top: 0;
+  position: fixed;
+  width: 100%;
+
+}
+
+.navbar ul li {
+  list-style: none;
+  display: none;
+
+}
+
+.w1 {
+  display: inline;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 100px;
+  margin-top: 100px;
+}
+
+.img {
+  width: 100px;
+  height: 100px;
+}
+
+.hero-section div h1 {
+  width: 70%;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.hero-section div p {
+  width: 70%;
+  margin-bottom: 20px;
+  line-height: 1.0;
+  color: grey;
+  font-size: 10px;
+}
+
+article {
+  background-color:whitesmoke ;
+  margin-top: 20px;
+  padding:40px;
+}
+article div {
+padding-left: 60px;
+  padding-top: 30px;
+
+}
+
+article div .p1 {
+  width: 60%;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+article div h1 {
+  margin-top: 10px;
+}
+
+
+.main1 {
+  display: flex;
+  padding-top: 20px;
+  margin-left: -20px;
+  
+  
+}
+
+.main1 div img {
+width: 50px;
+height: 50px;
+}
+
+.main1 div p {
+  width: 90px;
+  padding-bottom: 40px;
+  font-size: 12px;
+}
+
+header h2 {
+  margin-top: 30px;
+  margin-left: 100px;
+  margin-bottom: 30px;
+}
+
+main {
+  display: flex;
+  margin-left: 100px;
+  gap: 10px;
+}
+
+.img1 {
+  width: 200px;
+  height: 160px;
+  border-radius: 8px;
+  margin-left: 1%;
+}
+
+.p2 {
+  width: 70%;
+  padding: 5px;
+}
+
+.h4 {
+  width: 70%;
+  padding: 5px;
+  background-color: white;
+  /* box-shadow: 1px 20px 20px black */
+}
+
+.h4:hover {
+  color: rgb(59, 243, 157);
+}
+
+
+aside {
+  margin-top: 80px;
+  display: inline-block;
+  background-color: rgb(9, 19, 61);
+  padding: 40px;
+  margin-left: 40px;
+}
+aside {
+  justify-content: center;
+}
+aside div ul li {
+  list-style: none;
+  padding-bottom: 20px;
+}
+
+aside div a {
+  text-decoration: none;
+  color: white;
+  }
+
+  aside div a:hover {
+    color: rgb(51, 225, 238);
+    text-decoration: underline none;
+  }
+
+  .digital {
+    margin-top: 30px;
+    color: grey;
+  }
+
+
+}
